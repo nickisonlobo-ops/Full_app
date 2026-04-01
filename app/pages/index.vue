@@ -1,23 +1,15 @@
 <template>
   <div class="bg-[#05080F] text-white font-sans">
-
     <!-- Navbar -->
     <nav class="fixed top-0 inset-x-0 z-50 bg-[#05080F]/85 backdrop-blur-md border-b border-[#1A2A45]">
       <div class="max-w-6xl mx-auto px-6 flex items-center justify-between h-16">
-        <svg viewBox="0 0 260 46" fill="none" xmlns="http://www.w3.org/2000/svg" class="h-8 w-auto">
-          <defs>
-            <linearGradient id="xg" x1="0%" y1="100%" x2="100%" y2="0%">
-              <stop offset="0%" stop-color="#2563EB"/>
-              <stop offset="50%" stop-color="#06B6D4"/>
-              <stop offset="100%" stop-color="#10B981"/>
-            </linearGradient>
-          </defs>
-          <text y="38" font-size="42" font-weight="900" fill="white" font-family="Arial,sans-serif">E</text>
-          <text x="30" y="38" font-size="42" font-weight="900" fill="url(#xg)" font-family="Arial,sans-serif">X</text>
-          <text x="60" y="38" font-size="42" font-weight="900" fill="white" font-family="Arial,sans-serif">PAND</text>
-        </svg>
-        <a href="https://wa.me/5511940527609" target="_blank" rel="noopener noreferrer"
-          class="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-gradient-to-r from-blue-600 to-emerald-500 font-semibold text-sm hover:opacity-90 transition-opacity">
+        <img src="/logo.png" alt="Expand" class="h-5 w-auto object-contain" draggable="false" />
+        <a
+          href="https://wa.me/5511940527609"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-gradient-to-r from-blue-600 to-emerald-500 font-semibold text-sm hover:opacity-90 transition-opacity"
+        >
           Falar agora
         </a>
       </div>
@@ -30,30 +22,72 @@
       <div class="absolute inset-0 bg-[linear-gradient(rgba(255,255,255,0.025)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.025)_1px,transparent_1px)] bg-[size:60px_60px] pointer-events-none"></div>
 
       <div class="relative z-10 max-w-4xl mx-auto">
-        <span class="inline-flex items-center gap-2 px-4 py-1.5 mb-8 text-xs font-semibold tracking-widest uppercase rounded-full border border-[#1A2A45] bg-[#0C1628] text-cyan-400">
+        <span class="inline-flex items-center gap-2 px-4 py-1.5 mb-6 text-xs font-semibold tracking-widest uppercase rounded-full border border-[#1A2A45] bg-[#0C1628] text-cyan-400">
           <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
           Expansão de Negócios
         </span>
+
+        <div class="flex items-center justify-center gap-3 mb-7">
+          <div class="flex -space-x-2.5">
+            <span class="w-8 h-8 rounded-full bg-gradient-to-br from-blue-600 to-cyan-500 flex items-center justify-center text-xs font-bold text-white ring-2 ring-[#05080F]">R</span>
+            <span class="w-8 h-8 rounded-full bg-gradient-to-br from-emerald-500 to-cyan-500 flex items-center justify-center text-xs font-bold text-white ring-2 ring-[#05080F]">C</span>
+            <span class="w-8 h-8 rounded-full bg-gradient-to-br from-violet-600 to-blue-600 flex items-center justify-center text-xs font-bold text-white ring-2 ring-[#05080F]">F</span>
+            <span class="w-8 h-8 rounded-full bg-gradient-to-br from-amber-500 to-rose-500 flex items-center justify-center text-xs font-bold text-white ring-2 ring-[#05080F]">+</span>
+          </div>
+          <p class="text-sm text-slate-400">
+            <strong class="text-white">80+ empresas</strong> já crescem com a Expand
+          </p>
+        </div>
+
         <h1 class="text-5xl md:text-7xl font-extrabold leading-tight mb-6 tracking-tight">
           Estruturamos negócios para<br />
           <span class="bg-gradient-to-r from-blue-400 via-cyan-400 to-emerald-400 bg-clip-text text-transparent">
-            crescer com previsibilidade
+            crescer com estratégia
           </span>
         </h1>
+
         <p class="text-lg md:text-xl text-slate-400 mb-10 max-w-2xl mx-auto leading-relaxed">
-          Unimos estratégia, automação e inteligência artificial para ajudar empresas a vender mais, organizar processos e escalar sem depender de operação manual.
+          Unimos estratégia, automação e inteligência artificial para ajudar empresas a vender mais,
+          organizar processos e escalar sem depender de operação manual.
         </p>
+
         <div class="flex flex-col sm:flex-row gap-4 justify-center">
-          <a href="https://wa.me/5511940527609" target="_blank" rel="noopener noreferrer"
-            class="px-8 py-4 bg-gradient-to-r from-blue-600 to-emerald-500 hover:opacity-90 rounded-xl font-semibold text-lg transition-opacity shadow-lg shadow-blue-900/30">
-            Fale com um especialista
+          <a
+            href="https://wa.me/5511940527609"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center justify-center gap-2.5 px-8 py-4 bg-gradient-to-r from-blue-600 to-emerald-500 hover:opacity-90 rounded-xl font-semibold text-lg transition-opacity shadow-lg shadow-blue-900/30"
+          >
+            <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" />
+            </svg>
+            Falar com especialista
           </a>
-          <a href="#servicos"
-            class="px-8 py-4 border border-[#1A2A45] hover:border-cyan-700 hover:bg-[#0C1628] rounded-xl font-semibold text-lg transition-colors text-slate-300">
-            Nossos serviços
+
+          <a
+            href="#servicos"
+            class="inline-flex items-center justify-center px-8 py-4 border border-[#1A2A45] hover:border-cyan-700 hover:bg-[#0C1628] rounded-xl font-semibold text-lg transition-colors text-slate-300"
+          >
+            Ver nossos serviços
           </a>
         </div>
+
+        <p class="mt-6 text-sm text-slate-500 flex flex-wrap justify-center items-center gap-x-5 gap-y-1.5">
+          <span class="flex items-center gap-1.5">
+            <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 shrink-0"></span>
+            Sem compromisso
+          </span>
+          <span class="flex items-center gap-1.5">
+            <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 shrink-0"></span>
+            Resposta em minutos
+          </span>
+          <span class="flex items-center gap-1.5">
+            <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 shrink-0"></span>
+            Diagnóstico gratuito
+          </span>
+        </p>
       </div>
+
       <div class="absolute bottom-0 inset-x-0 h-32 bg-gradient-to-t from-[#05080F] to-transparent pointer-events-none"></div>
     </header>
 
@@ -69,20 +103,109 @@
     </section>
 
     <!-- Services -->
-    <section id="servicos" class="py-24 px-6 bg-[#05080F]">
+    <section id="servicos" class="scroll-mt-24 py-24 px-6 bg-[#05080F]">
       <div class="max-w-5xl mx-auto">
-        <span class="block text-center text-cyan-400 text-xs font-semibold tracking-widest uppercase mb-4">O que fazemos</span>
+        <span class="block text-center text-cyan-400 text-xs font-semibold tracking-widest uppercase mb-4">
+          O que fazemos
+        </span>
         <h2 class="text-3xl md:text-5xl font-bold text-center mb-4 tracking-tight">Serviços</h2>
         <p class="text-slate-400 text-center mb-16 max-w-xl mx-auto">
           Soluções pensadas para negócios que querem vender mais, automatizar a operação e crescer de forma inteligente.
         </p>
+
         <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
-          <div v-for="service in services" :key="service.title"
-            class="group relative bg-[#0C1628] rounded-2xl p-7 border border-[#1A2A45] hover:border-cyan-800 transition-all duration-300 overflow-hidden">
+          <div
+            v-for="service in services"
+            :key="service.title"
+            class="group relative bg-[#0C1628] rounded-2xl p-7 border border-[#1A2A45] hover:border-cyan-800 transition-all duration-300 overflow-hidden"
+          >
             <div class="absolute top-0 inset-x-0 h-px bg-gradient-to-r from-blue-600 via-cyan-500 to-emerald-500 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
             <div class="w-9 h-9 text-cyan-400 mb-5" v-html="service.icon"></div>
             <h3 class="text-base font-bold mb-2 text-white">{{ service.title }}</h3>
             <p class="text-slate-400 text-sm leading-relaxed">{{ service.description }}</p>
+          </div>
+        </div>
+
+        <div class="mt-12 text-center">
+          <a
+            href="https://wa.me/5511940527609"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-2.5 px-8 py-4 bg-gradient-to-r from-blue-600 to-emerald-500 hover:opacity-90 rounded-xl font-semibold text-lg transition-opacity shadow-lg shadow-blue-900/30"
+          >
+            <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" />
+            </svg>
+            Quero esses serviços para meu negócio
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Brazil Coverage -->
+    <section class="py-24 px-6 bg-[#080E1A] border-t border-[#1A2A45]">
+      <div class="max-w-5xl mx-auto">
+        <span class="block text-center text-cyan-400 text-xs font-semibold tracking-widest uppercase mb-4">
+          Cobertura Nacional
+        </span>
+        <h2 class="text-3xl md:text-5xl font-bold text-center mb-4 tracking-tight">Atendemos todo o Brasil</h2>
+        <p class="text-slate-400 text-center mb-16 max-w-xl mx-auto">
+          Somos 100% digitais — atendemos empresas de qualquer estado, de qualquer região do país, sem fronteiras.
+        </p>
+
+        <div class="flex flex-col lg:flex-row items-center gap-12">
+          <div class="relative lg:w-1/2 flex justify-center group">
+            <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-80 h-80 rounded-full bg-emerald-600/10 blur-[100px] pointer-events-none transition-all duration-700 group-hover:bg-emerald-500/20 group-hover:scale-110"></div>
+            <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-60 h-60 rounded-full bg-blue-700/10 blur-[70px] pointer-events-none"></div>
+
+            <img
+              :src="brazilMapSrc"
+              alt="Mapa do Brasil"
+              class="relative z-10 w-full max-w-[320px] md:max-w-[380px] object-contain drop-shadow-[0_20px_60px_rgba(16,185,129,0.25)] transition-all duration-500 group-hover:drop-shadow-[0_30px_80px_rgba(16,185,129,0.45)] group-hover:scale-105 group-hover:-translate-y-2 select-none"
+              draggable="false"
+            />
+          </div>
+
+          <div class="lg:w-1/2 flex flex-col gap-5">
+            <p class="text-lg text-slate-300 leading-relaxed">
+              Nossa operação é totalmente remota e abrange negócios em todos os
+              <strong class="text-white">27 estados</strong>.
+              Onde você estiver, estamos juntos.
+            </p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mt-2">
+              <div
+                v-for="region in regions"
+                :key="region.name"
+                class="flex items-center gap-3 px-4 py-3 rounded-xl bg-[#0C1628] border border-[#1A2A45] hover:border-cyan-800/60 hover:bg-[#0f1e3a] transition-all duration-200 cursor-default"
+              >
+                <span
+                  class="w-2.5 h-2.5 rounded-full shrink-0"
+                  :style="{ backgroundColor: region.color, boxShadow: `0 0 8px ${region.color}` }"
+                ></span>
+                <div>
+                  <p class="text-sm font-bold text-white">{{ region.name }}</p>
+                  <p class="text-xs text-slate-400">{{ region.states }}</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-4 flex flex-wrap items-center gap-5 p-5 rounded-2xl bg-gradient-to-r from-blue-900/30 to-cyan-900/20 border border-cyan-900/40">
+              <div class="text-center">
+                <p class="text-4xl font-extrabold bg-gradient-to-r from-blue-400 via-cyan-400 to-emerald-400 bg-clip-text text-transparent">27</p>
+                <p class="text-slate-400 text-xs mt-1">estados</p>
+              </div>
+              <div class="w-px h-12 bg-[#1A2A45]"></div>
+              <div class="text-center">
+                <p class="text-4xl font-extrabold bg-gradient-to-r from-blue-400 via-cyan-400 to-emerald-400 bg-clip-text text-transparent">5</p>
+                <p class="text-slate-400 text-xs mt-1">regiões</p>
+              </div>
+              <div class="w-px h-12 bg-[#1A2A45]"></div>
+              <div class="text-center">
+                <p class="text-4xl font-extrabold bg-gradient-to-r from-blue-400 via-cyan-400 to-emerald-400 bg-clip-text text-transparent">100%</p>
+                <p class="text-slate-400 text-xs mt-1">digital e remoto</p>
+              </div>
+            </div>
           </div>
         </div>
       </div>
@@ -91,13 +214,17 @@
     <!-- How it works -->
     <section class="py-24 px-6 bg-[#080E1A] border-y border-[#1A2A45]">
       <div class="max-w-5xl mx-auto">
-        <span class="block text-center text-cyan-400 text-xs font-semibold tracking-widest uppercase mb-4">Metodologia</span>
+        <span class="block text-center text-cyan-400 text-xs font-semibold tracking-widest uppercase mb-4">
+          Metodologia
+        </span>
         <h2 class="text-3xl md:text-5xl font-bold text-center mb-4 tracking-tight">Como funciona</h2>
         <p class="text-slate-400 text-center mb-16 max-w-xl mx-auto">
           Um processo claro, direto e com resultados mensuráveis em cada etapa.
         </p>
+
         <div class="relative">
           <div class="hidden md:block absolute top-8 left-[10%] right-[10%] h-px bg-gradient-to-r from-blue-600/40 via-cyan-500/40 to-emerald-500/40"></div>
+
           <div class="grid md:grid-cols-4 gap-10">
             <div v-for="step in steps" :key="step.number" class="flex flex-col items-center text-center">
               <div class="relative z-10 w-16 h-16 rounded-full flex items-center justify-center mb-6 bg-gradient-to-br from-blue-600 to-emerald-500 ring-4 ring-[#080E1A] shadow-lg shadow-blue-900/40">
@@ -114,11 +241,17 @@
     <!-- Trust -->
     <section class="py-24 px-6 bg-[#05080F]">
       <div class="max-w-5xl mx-auto">
-        <span class="block text-center text-cyan-400 text-xs font-semibold tracking-widest uppercase mb-4">Por que nós</span>
+        <span class="block text-center text-cyan-400 text-xs font-semibold tracking-widest uppercase mb-4">
+          Por que nós
+        </span>
         <h2 class="text-3xl md:text-5xl font-bold text-center mb-16 tracking-tight">O que nos diferencia</h2>
+
         <div class="grid md:grid-cols-3 gap-6">
-          <div v-for="trust in trusts" :key="trust.title"
-            class="flex gap-4 p-6 rounded-2xl bg-[#0C1628] border border-[#1A2A45] hover:border-cyan-800 transition-colors">
+          <div
+            v-for="trust in trusts"
+            :key="trust.title"
+            class="flex gap-4 p-6 rounded-2xl bg-[#0C1628] border border-[#1A2A45] hover:border-cyan-800 transition-colors"
+          >
             <div class="shrink-0 w-9 h-9 text-cyan-400 mt-0.5" v-html="trust.icon"></div>
             <div>
               <h3 class="text-sm font-bold mb-1 text-white">{{ trust.title }}</h3>
@@ -129,63 +262,190 @@
       </div>
     </section>
 
+    <!-- Testimonials -->
+    <section class="py-24 px-6 bg-[#080E1A] border-y border-[#1A2A45]">
+      <div class="max-w-5xl mx-auto">
+        <span class="block text-center text-cyan-400 text-xs font-semibold tracking-widest uppercase mb-4">
+          Depoimentos
+        </span>
+        <h2 class="text-3xl md:text-5xl font-bold text-center mb-4 tracking-tight">O que dizem nossos clientes</h2>
+
+        <div class="flex items-center justify-center gap-3 mb-5">
+          <div class="flex gap-0.5">
+            <svg v-for="s in 5" :key="s" class="w-5 h-5 fill-amber-400" viewBox="0 0 24 24">
+              <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+            </svg>
+          </div>
+          <span class="text-white font-semibold">4.9/5</span>
+          <span class="text-slate-500 text-sm">baseado em 80+ avaliações</span>
+        </div>
+
+        <p class="text-slate-400 text-center mb-16 max-w-xl mx-auto">
+          Resultados reais de empresas que decidiram crescer com estrutura.
+        </p>
+
+        <div class="grid md:grid-cols-3 gap-6">
+          <div
+            v-for="testimonial in testimonials"
+            :key="testimonial.name"
+            class="group relative flex flex-col gap-5 p-7 rounded-2xl bg-[#0C1628] border border-[#1A2A45] hover:border-cyan-800 transition-all duration-300 overflow-hidden"
+          >
+            <div class="absolute top-0 inset-x-0 h-px bg-gradient-to-r from-blue-600 via-cyan-500 to-emerald-500 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+
+            <div class="flex gap-1">
+              <svg v-for="i in 5" :key="i" class="w-4 h-4 fill-amber-400" viewBox="0 0 24 24">
+                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+              </svg>
+            </div>
+
+            <p class="text-slate-300 text-sm leading-relaxed flex-1">&ldquo;{{ testimonial.text }}&rdquo;</p>
+
+            <div class="flex items-center gap-3 pt-4 border-t border-[#1A2A45]">
+              <div
+                class="w-10 h-10 rounded-full flex items-center justify-center text-sm font-bold shrink-0 text-white"
+                :style="{ background: testimonial.avatarBg }"
+              >
+                {{ testimonial.initials }}
+              </div>
+              <div>
+                <p class="text-sm font-bold text-white">{{ testimonial.name }}</p>
+                <p class="text-xs text-slate-500">{{ testimonial.role }}</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="py-24 px-6 bg-[#05080F] border-t border-[#1A2A45]">
+      <div class="max-w-3xl mx-auto">
+        <span class="block text-center text-cyan-400 text-xs font-semibold tracking-widest uppercase mb-4">
+          Dúvidas frequentes
+        </span>
+        <h2 class="text-3xl md:text-5xl font-bold text-center mb-16 tracking-tight">Perguntas frequentes</h2>
+
+        <div class="divide-y divide-[#1A2A45]">
+          <div v-for="(faq, i) in faqs" :key="i" class="py-5">
+            <button
+              class="flex w-full items-center justify-between gap-4 text-left group"
+              @click="openFaq = openFaq === i ? null : i"
+            >
+              <span class="font-semibold text-white group-hover:text-cyan-400 transition-colors">
+                {{ faq.q }}
+              </span>
+
+              <svg
+                class="shrink-0 w-5 h-5 text-cyan-400 transition-transform duration-300"
+                :class="{ 'rotate-45': openFaq === i }"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path d="M12 5v14M5 12h14" stroke-linecap="round" />
+              </svg>
+            </button>
+
+            <div v-show="openFaq === i" class="pt-3 pb-1 text-slate-400 text-sm leading-relaxed">
+              {{ faq.a }}
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- CTA -->
-    <section id="contato" class="relative py-28 px-6 overflow-hidden text-center bg-[#080E1A] border-t border-[#1A2A45]">
+    <section
+      id="contato"
+      class="scroll-mt-24 relative py-28 px-6 overflow-hidden text-center bg-[#080E1A] border-t border-[#1A2A45]"
+    >
       <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[300px] rounded-full bg-blue-700/25 blur-[110px] pointer-events-none"></div>
       <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[300px] h-[200px] rounded-full bg-emerald-600/15 blur-[80px] pointer-events-none"></div>
+
       <div class="relative z-10 max-w-2xl mx-auto">
-        <span class="inline-block px-4 py-1.5 mb-6 text-xs font-semibold tracking-widest uppercase rounded-full border border-[#1A2A45] bg-[#0C1628] text-cyan-400">
-          Próximo passo
+        <span class="inline-block px-4 py-1.5 mb-3 text-xs font-semibold tracking-widest uppercase rounded-full border border-amber-500/40 bg-amber-500/10 text-amber-400">
+          ⚡ Vagas limitadas por mês
         </span>
+
         <h2 class="text-3xl md:text-5xl font-bold mb-6 tracking-tight">
           Pronto para crescer<br />
-          <span class="bg-gradient-to-r from-blue-400 via-cyan-400 to-emerald-400 bg-clip-text text-transparent">de verdade?</span>
+          <span class="bg-gradient-to-r from-blue-400 via-cyan-400 to-emerald-400 bg-clip-text text-transparent">
+            de verdade?
+          </span>
         </h2>
+
         <p class="text-slate-400 mb-10 text-lg">
-          Vamos montar uma estrutura de crescimento para o seu negócio com automação, inteligência e foco em resultado.
+          Agende uma conversa gratuita e receba um diagnóstico personalizado para o seu negócio — sem compromisso.
         </p>
-        <a href="https://wa.me/5511940527609" target="_blank" rel="noopener noreferrer"
-          class="inline-block px-10 py-4 bg-gradient-to-r from-blue-600 to-emerald-500 font-bold text-lg rounded-xl hover:opacity-90 transition-opacity shadow-xl shadow-blue-900/30">
-          Entre em contato
+
+        <a
+          href="https://wa.me/5511940527609"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center gap-3 px-10 py-4 bg-gradient-to-r from-blue-600 to-emerald-500 font-bold text-lg rounded-xl hover:opacity-90 transition-opacity shadow-xl shadow-blue-900/30"
+        >
+          <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" />
+          </svg>
+          Quero estruturar meu crescimento
         </a>
+
+        <p class="mt-6 text-sm text-slate-500 flex flex-wrap justify-center gap-x-6 gap-y-1">
+          <span>✓ Diagnóstico gratuito</span>
+          <span>✓ Sem contratos longos</span>
+          <span>✓ Resultado em até 60 dias</span>
+        </p>
       </div>
     </section>
 
     <!-- Footer -->
     <footer class="py-10 px-6 bg-[#05080F] border-t border-[#1A2A45]">
-      <div class="max-w-5xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
-        <svg viewBox="0 0 260 46" fill="none" xmlns="http://www.w3.org/2000/svg" class="h-7 w-auto">
-          <defs>
-            <linearGradient id="xg2" x1="0%" y1="100%" x2="100%" y2="0%">
-              <stop offset="0%" stop-color="#2563EB"/>
-              <stop offset="50%" stop-color="#06B6D4"/>
-              <stop offset="100%" stop-color="#10B981"/>
-            </linearGradient>
-          </defs>
-          <text y="38" font-size="42" font-weight="900" fill="white" font-family="Arial,sans-serif">E</text>
-          <text x="30" y="38" font-size="42" font-weight="900" fill="url(#xg2)" font-family="Arial,sans-serif">X</text>
-          <text x="60" y="38" font-size="42" font-weight="900" fill="white" font-family="Arial,sans-serif">PAND</text>
-        </svg>
-        <p class="text-slate-500 text-sm">© 2026 Expand Expansão de Negócios. Todos os direitos reservados.</p>
-        <a href="https://wa.me/5511940527609" target="_blank" rel="noopener noreferrer"
-          class="text-sm text-cyan-400 hover:text-cyan-300 transition-colors">(11) 94052-7609</a>
+      <div class="max-w-5xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4 text-center md:text-left">
+        <img src="/logo.png" alt="Expand" class="h-8 w-auto object-contain" draggable="false" />
+        <p class="text-slate-500 text-sm leading-relaxed">
+          © 2026 Expand Expansão de Negócios. Todos os direitos reservados.
+        </p>
+        <a
+          href="https://wa.me/5511940527609"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="text-sm text-cyan-400 hover:text-cyan-300 transition-colors"
+        >
+          (11) 94052-7609
+        </a>
       </div>
     </footer>
 
+    <!-- Floating WhatsApp -->
+    <a
+      href="https://wa.me/5511940527609"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="fixed bottom-6 right-6 z-50 flex items-center gap-2.5 px-5 py-3.5 bg-[#25D366] hover:bg-[#20bf5c] text-white font-semibold rounded-full shadow-2xl shadow-black/40 transition-all duration-300 hover:scale-105"
+      aria-label="Falar no WhatsApp"
+    >
+      <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" />
+      </svg>
+      <span class="hidden sm:inline text-sm">Falar no WhatsApp</span>
+    </a>
   </div>
 </template>
 
 <script setup lang="ts">
+import { ref } from 'vue'
+
 const clockSvg = `<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" /></svg>`
 const checkSvg = `<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75 11.25 15 15 9.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" /></svg>`
 const chipSvg = `<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M8.25 3v1.5M4.5 8.25H3m18 0h-1.5M4.5 12H3m18 0h-1.5m-15 3.75H3m18 0h-1.5M8.25 19.5V21M12 3v1.5m0 15V21m3.75-18v1.5m0 15V21m-9-1.5h10.5a2.25 2.25 0 0 0 2.25-2.25V6.75a2.25 2.25 0 0 0-2.25-2.25H6.75A2.25 2.25 0 0 0 4.5 6.75v10.5a2.25 2.25 0 0 0 2.25 2.25Zm.75-12h9v9h-9v-9Z" /></svg>`
 const trendSvg = `<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 18 9 11.25l4.306 4.306a11.95 11.95 0 0 1 5.814-5.518l2.74-1.22m0 0-5.94-2.281m5.94 2.28-2.28 5.941" /></svg>`
 
 const stats = [
-  { icon: clockSvg, value: '24h', label: 'Atendimento automatizado' },
-  { icon: checkSvg, value: '100%', label: 'Processos personalizados' },
-  { icon: chipSvg, value: 'IA + n8n', label: 'Tecnologia aplicada' },
-  { icon: trendSvg, value: 'Escala', label: 'Foco em crescimento' },
+  { icon: trendSvg, value: '80+', label: 'Empresas atendidas' },
+  { icon: checkSvg, value: '3×', label: 'Média de leads gerados' },
+  { icon: clockSvg, value: '40h', label: 'Economizadas por semana' },
+  { icon: chipSvg, value: '60d', label: 'Para resultados reais' },
 ]
 
 const funnelSvg = `<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3c2.755 0 5.455.232 8.083.678.533.09.917.556.917 1.096v1.044a2.25 2.25 0 0 1-.659 1.591l-5.432 5.432a2.25 2.25 0 0 0-.659 1.591v2.927a2.25 2.25 0 0 1-1.244 2.013L9.75 21v-6.568a2.25 2.25 0 0 0-.659-1.591L3.659 7.409A2.25 2.25 0 0 1 3 5.818V4.774c0-.54.384-1.006.917-1.096A48.32 48.32 0 0 1 12 3Z" /></svg>`
@@ -197,34 +457,46 @@ const services = [
   {
     icon: funnelSvg,
     title: 'Captação de Clientes',
-    description:
-      'Criamos estratégias de atração com tráfego pago, funis e posicionamento para gerar leads mais qualificados.',
+    description: 'Criamos estratégias de atração com tráfego pago, funis e posicionamento para gerar leads mais qualificados.',
   },
   {
     icon: chatSvg,
     title: 'Automação de Atendimento',
-    description:
-      'Implantamos atendimento com IA no WhatsApp para responder, qualificar e acelerar o fechamento de novos clientes.',
+    description: 'Implantamos atendimento com IA no WhatsApp para responder, qualificar e acelerar o fechamento de novos clientes.',
   },
   {
     icon: cogSvg,
     title: 'Automação de Processos',
-    description:
-      'Conectamos sistemas, organizamos fluxos e automatizamos tarefas repetitivas para sua operação ganhar velocidade.',
+    description: 'Conectamos sistemas, organizamos fluxos e automatizamos tarefas repetitivas para sua operação ganhar velocidade.',
   },
   {
     icon: barSvg,
     title: 'Escala Estruturada',
-    description:
-      'Preparamos sua empresa para crescer com mais controle, previsibilidade e menos dependência do operacional.',
+    description: 'Preparamos sua empresa para crescer com mais controle, previsibilidade e menos dependência do operacional.',
   },
 ]
 
 const steps = [
-  { number: '01', title: 'Diagnóstico', description: 'Entendemos a fundo o seu negócio, gargalos e oportunidades antes de propor qualquer solução.' },
-  { number: '02', title: 'Estratégia', description: 'Desenhamos um plano personalizado com ferramentas, fluxos e metas claras para o seu contexto.' },
-  { number: '03', title: 'Implementação', description: 'Executamos tudo com agilidade — automações, integrações e estrutura de captação no ar rapidamente.' },
-  { number: '04', title: 'Resultado', description: 'Monitoramos os indicadores e ajustamos continuamente para garantir crescimento consistente.' },
+  {
+    number: '01',
+    title: 'Diagnóstico',
+    description: 'Entendemos a fundo o seu negócio, gargalos e oportunidades antes de propor qualquer solução.',
+  },
+  {
+    number: '02',
+    title: 'Estratégia',
+    description: 'Desenhamos um plano personalizado com ferramentas, fluxos e metas claras para o seu contexto.',
+  },
+  {
+    number: '03',
+    title: 'Implementação',
+    description: 'Executamos tudo com agilidade — automações, integrações e estrutura de captação no ar rapidamente.',
+  },
+  {
+    number: '04',
+    title: 'Resultado',
+    description: 'Monitoramos os indicadores e ajustamos continuamente para garantir crescimento consistente.',
+  },
 ]
 
 const shieldSvg = `<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75 11.25 15 15 9.75m-3-7.036A11.959 11.959 0 0 1 3.598 6 11.99 11.99 0 0 0 3 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285Z" /></svg>`
@@ -241,5 +513,68 @@ const trusts = [
   { icon: wrenchSvg, title: 'Suporte contínuo', description: 'Não entregamos e sumimos. Acompanhamos, ajustamos e evoluímos junto com você.' },
   { icon: eyeSvg, title: 'Total visibilidade', description: 'Você acompanha cada ação, métrica e resultado em tempo real — sem caixas pretas.' },
   { icon: lockSvg, title: 'Foco em resultado', description: 'Nossa operação é orientada a números. Cada decisão é baseada em dados, não em achismo.' },
+]
+
+const brazilMapSrc = '/brazil-map.png'
+
+const regions = [
+  { name: 'Norte', states: 'AM · PA · RO · AC · RR · AP · TO', color: '#10B981' },
+  { name: 'Nordeste', states: 'MA · PI · CE · RN · PB · PE · AL · SE · BA', color: '#06B6D4' },
+  { name: 'Centro-Oeste', states: 'MT · MS · GO · DF', color: '#F59E0B' },
+  { name: 'Sudeste', states: 'SP · RJ · MG · ES', color: '#A78BFA' },
+  { name: 'Sul', states: 'PR · SC · RS', color: '#F472B6' },
+]
+
+const testimonials = [
+  {
+    name: 'Rodrigo Mendes',
+    role: 'CEO — Construtora Mendes & Filhos',
+    initials: 'RM',
+    avatarBg: 'linear-gradient(135deg,#2563eb,#06b6d4)',
+    text: 'Em menos de 60 dias a Expand estruturou todo o nosso funil de vendas e implantou atendimento automático no WhatsApp. Triplicamos os leads qualificados sem contratar mais ninguém.',
+  },
+  {
+    name: 'Camila Souza',
+    role: 'Diretora Comercial — EduTech Aprendê',
+    initials: 'CS',
+    avatarBg: 'linear-gradient(135deg,#059669,#06b6d4)',
+    text: 'A automação implementada nos poupou mais de 40 horas de trabalho manual por semana. Hoje minha equipe foca 100% em vendas, não em tarefas operacionais.',
+  },
+  {
+    name: 'Felipe Andrade',
+    role: 'Sócio-fundador — Clínica Andrade',
+    initials: 'FA',
+    avatarBg: 'linear-gradient(135deg,#7c3aed,#2563eb)',
+    text: 'Hoje temos agendamento automático, redução de faltas e muito mais previsibilidade na receita mensal. Não imaginava que uma clínica podia se beneficiar tanto de IA.',
+  },
+]
+
+const openFaq = ref<number | null>(null)
+
+const faqs = [
+  {
+    q: 'Quanto tempo leva para ver resultados?',
+    a: 'A maioria dos clientes começa a ver resultados entre 30 e 60 dias. Já nas primeiras semanas as automações implantadas economizam horas de trabalho e qualificam mais leads.',
+  },
+  {
+    q: 'Para que tipo de negócio a Expand atende?',
+    a: 'Atendemos negócios B2B e B2C de todos os segmentos — clínicas, construtoras, escolas, e-commerces e empresas de serviços. Se você tem clientes e quer vender mais ou organizar sua operação, trabalhamos com você.',
+  },
+  {
+    q: 'Preciso ter conhecimento técnico?',
+    a: 'Não. Cuidamos de toda a parte técnica — automações, integrações e IA. Você apenas participa do diagnóstico inicial e valida os resultados.',
+  },
+  {
+    q: 'Como funciona o modelo de contrato?',
+    a: 'Trabalhamos sem contratos longos e sem fidelidade obrigatória. O foco está em construir uma parceria baseada em resultado, clareza e evolução contínua.',
+  },
+  {
+    q: 'Vocês atendem empresas fora de São Paulo?',
+    a: 'Sim. Nosso atendimento é 100% digital, então conseguimos estruturar operações e implantar soluções para empresas de qualquer estado do Brasil.',
+  },
+  {
+    q: 'O diagnóstico inicial é realmente gratuito?',
+    a: 'Sim. A primeira conversa é gratuita e sem compromisso. Nela entendemos seu momento, avaliamos oportunidades e mostramos o que faz sentido implementar.',
+  },
 ]
 </script>
