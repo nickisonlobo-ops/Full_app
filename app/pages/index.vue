@@ -39,14 +39,14 @@
           </p>
         </div>
 
-        <h1 class="text-5xl md:text-7xl font-extrabold leading-tight mb-6 tracking-tight">
+        <h1 class="section-title text-5xl md:text-7xl font-extrabold leading-tight mb-6 tracking-tight">
           Estruturamos negócios para<br />
           <span class="bg-gradient-to-r from-blue-400 via-cyan-400 to-emerald-400 bg-clip-text text-transparent">
             vender mais e crescer com previsibilidade
           </span>
         </h1>
 
-        <p class="text-lg md:text-xl text-slate-400 mb-10 max-w-3xl mx-auto leading-relaxed">
+        <p class="reveal text-lg md:text-xl text-slate-400 mb-10 max-w-3xl mx-auto leading-relaxed">
           Atraia mais clientes, automatize o atendimento e organize sua operação para escalar com mais controle.
         </p>
 
@@ -71,7 +71,7 @@
           </a>
         </div>
 
-        <p class="mt-6 text-sm text-slate-500 flex flex-wrap justify-center items-center gap-x-5 gap-y-1.5">
+        <p class="reveal mt-6 text-sm text-slate-500 flex flex-wrap justify-center items-center gap-x-5 gap-y-1.5">
           <span class="flex items-center gap-1.5">
             <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 shrink-0"></span>
             Sem compromisso
@@ -93,14 +93,14 @@
     <!-- Stats -->
     <section class="py-20 px-6 bg-[#080E1A] border-y border-[#1A2A45]">
       <div class="max-w-5xl mx-auto">
-        <span class="block text-center text-cyan-400 text-xs font-semibold tracking-widest uppercase mb-4">
+        <span class="reveal block text-center text-cyan-400 text-xs font-semibold tracking-widest uppercase mb-4">
           Resultados
         </span>
-        <h2 class="text-3xl md:text-5xl font-bold text-center mb-16 tracking-tight">
+        <h2 class="section-title text-3xl md:text-5xl font-bold text-center mb-16 tracking-tight">
           Resultados que a estrutura certa pode gerar
         </h2>
         <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
-          <div v-for="stat in stats" :key="stat.label" class="flex flex-col items-center gap-3 text-center">
+          <div v-for="(stat, i) in stats" :key="stat.label" class="reveal flex flex-col items-center gap-3 text-center" :style="{ transitionDelay: i * 120 + 'ms' }">
             <div class="w-10 h-10 text-cyan-400 mx-auto" v-html="stat.icon"></div>
             <p class="text-4xl font-extrabold text-white">{{ stat.value }}</p>
             <p class="text-slate-400 text-sm">{{ stat.label }}</p>
@@ -112,19 +112,20 @@
     <!-- Services -->
     <section id="servicos" class="scroll-mt-24 py-24 px-6 bg-[#05080F]">
       <div class="max-w-5xl mx-auto">
-        <span class="block text-center text-cyan-400 text-xs font-semibold tracking-widest uppercase mb-4">
+        <span class="reveal block text-center text-cyan-400 text-xs font-semibold tracking-widest uppercase mb-4">
           O que fazemos
         </span>
-        <h2 class="text-3xl md:text-5xl font-bold text-center mb-4 tracking-tight">Soluções para destravar seu crescimento</h2>
-        <p class="text-slate-400 text-center mb-16 max-w-2xl mx-auto">
+        <h2 class="section-title text-3xl md:text-5xl font-bold text-center mb-4 tracking-tight">Soluções para destravar seu crescimento</h2>
+        <p class="reveal text-slate-400 text-center mb-16 max-w-2xl mx-auto">
           Criamos soluções para atrair clientes, automatizar processos e preparar sua empresa para crescer com mais eficiência e previsibilidade.
         </p>
 
         <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
           <div
-            v-for="service in services"
+            v-for="(service, i) in services"
             :key="service.title"
-            class="group relative bg-[#0C1628] rounded-2xl p-7 border border-[#1A2A45] hover:border-cyan-800 transition-all duration-300 overflow-hidden"
+            class="reveal group relative bg-[#0C1628] rounded-2xl p-7 border border-[#1A2A45] hover:border-cyan-800 transition-all duration-300 overflow-hidden"
+            :style="{ transitionDelay: i * 120 + 'ms' }"
           >
             <div class="absolute top-0 inset-x-0 h-px bg-gradient-to-r from-blue-600 via-cyan-500 to-emerald-500 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
             <div class="flex items-center gap-3 mb-3">
@@ -135,7 +136,7 @@
           </div>
         </div>
 
-        <div class="mt-12 text-center">
+        <div class="reveal mt-12 text-center">
           <a
             href="https://wa.me/5511940527609"
             target="_blank"
@@ -154,11 +155,11 @@
     <!-- How it works -->
     <section id="como-funciona" class="scroll-mt-24 py-24 px-6 bg-[#080E1A] border-y border-[#1A2A45]">
       <div class="max-w-5xl mx-auto">
-        <span class="block text-center text-cyan-400 text-xs font-semibold tracking-widest uppercase mb-4">
+        <span class="reveal block text-center text-cyan-400 text-xs font-semibold tracking-widest uppercase mb-4">
           Metodologia
         </span>
-        <h2 class="text-3xl md:text-5xl font-bold text-center mb-4 tracking-tight">Como funciona</h2>
-        <p class="text-slate-400 text-center mb-16 max-w-xl mx-auto">
+        <h2 class="section-title text-3xl md:text-5xl font-bold text-center mb-4 tracking-tight">Como funciona</h2>
+        <p class="reveal text-slate-400 text-center mb-16 max-w-xl mx-auto">
           Um processo claro, direto e com resultados mensuráveis em cada etapa.
         </p>
 
@@ -166,7 +167,7 @@
           <div class="hidden md:block absolute top-8 left-[10%] right-[10%] h-px bg-gradient-to-r from-blue-600/40 via-cyan-500/40 to-emerald-500/40"></div>
 
           <div class="grid md:grid-cols-4 gap-10">
-            <div v-for="step in steps" :key="step.number" class="flex flex-col items-center text-center">
+            <div v-for="(step, i) in steps" :key="step.number" class="reveal flex flex-col items-center text-center" :style="{ transitionDelay: i * 120 + 'ms' }">
               <div class="relative z-10 w-16 h-16 rounded-full flex items-center justify-center mb-6 bg-gradient-to-br from-blue-600 to-emerald-500 ring-4 ring-[#080E1A] shadow-lg shadow-blue-900/40">
                 <span class="text-white font-extrabold text-lg">{{ step.number }}</span>
               </div>
@@ -181,12 +182,12 @@
     <!-- Testimonials -->
     <section class="py-24 px-6 bg-[#05080F]">
       <div class="max-w-5xl mx-auto">
-        <span class="block text-center text-cyan-400 text-xs font-semibold tracking-widest uppercase mb-4">
+        <span class="reveal block text-center text-cyan-400 text-xs font-semibold tracking-widest uppercase mb-4">
           Depoimentos
         </span>
-        <h2 class="text-3xl md:text-5xl font-bold text-center mb-4 tracking-tight">O que dizem nossos clientes</h2>
+        <h2 class="section-title text-3xl md:text-5xl font-bold text-center mb-4 tracking-tight">O que dizem nossos clientes</h2>
 
-        <div class="flex items-center justify-center gap-3 mb-5">
+        <div class="reveal flex items-center justify-center gap-3 mb-5">
           <div class="flex gap-0.5">
             <svg v-for="s in 5" :key="s" class="w-5 h-5 fill-amber-400" viewBox="0 0 24 24">
               <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
@@ -196,15 +197,16 @@
           <span class="text-slate-500 text-sm">baseado em 80+ avaliações</span>
         </div>
 
-        <p class="text-slate-400 text-center mb-16 max-w-xl mx-auto">
+        <p class="reveal text-slate-400 text-center mb-16 max-w-xl mx-auto">
           Resultados reais de empresas que decidiram crescer com estrutura.
         </p>
 
         <div class="grid md:grid-cols-3 gap-6">
           <div
-            v-for="testimonial in testimonials"
+            v-for="(testimonial, i) in testimonials"
             :key="testimonial.name"
-            class="group relative flex flex-col gap-5 p-7 rounded-2xl bg-[#0C1628] border border-[#1A2A45] hover:border-cyan-800 transition-all duration-300 overflow-hidden"
+            class="reveal group relative flex flex-col gap-5 p-7 rounded-2xl bg-[#0C1628] border border-[#1A2A45] hover:border-cyan-800 transition-all duration-300 overflow-hidden"
+            :style="{ transitionDelay: i * 150 + 'ms' }"
           >
             <div class="absolute top-0 inset-x-0 h-px bg-gradient-to-r from-blue-600 via-cyan-500 to-emerald-500 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
 
@@ -236,16 +238,17 @@
     <!-- Trust -->
     <section class="py-24 px-6 bg-[#080E1A] border-y border-[#1A2A45]">
       <div class="max-w-5xl mx-auto">
-        <span class="block text-center text-cyan-400 text-xs font-semibold tracking-widest uppercase mb-4">
+        <span class="reveal block text-center text-cyan-400 text-xs font-semibold tracking-widest uppercase mb-4">
           Por que nós
         </span>
-        <h2 class="text-3xl md:text-5xl font-bold text-center mb-16 tracking-tight">O que nos diferencia</h2>
+        <h2 class="section-title text-3xl md:text-5xl font-bold text-center mb-16 tracking-tight">O que nos diferencia</h2>
 
         <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
           <div
-            v-for="trust in trusts"
+            v-for="(trust, i) in trusts"
             :key="trust.title"
-            class="p-6 rounded-2xl bg-[#0C1628] border border-[#1A2A45] hover:border-cyan-800 transition-colors"
+            class="reveal p-6 rounded-2xl bg-[#0C1628] border border-[#1A2A45] hover:border-cyan-800 transition-colors"
+            :style="{ transitionDelay: i * 120 + 'ms' }"
           >
             <div class="flex items-center gap-3 mb-3">
               <div class="w-9 h-9 text-cyan-400 shrink-0" v-html="trust.icon"></div>
@@ -260,16 +263,16 @@
     <!-- Coverage + Digital -->
     <section class="py-24 px-6 bg-[#05080F] border-y border-[#1A2A45]">
       <div class="max-w-5xl mx-auto">
-        <span class="block text-center text-cyan-400 text-xs font-semibold tracking-widest uppercase mb-4">
+        <span class="reveal block text-center text-cyan-400 text-xs font-semibold tracking-widest uppercase mb-4">
           Cobertura Nacional
         </span>
-        <h2 class="text-3xl md:text-5xl font-bold text-center mb-4 tracking-tight">Atendemos empresas em todo o Brasil</h2>
-        <p class="text-slate-400 text-center mb-16 max-w-2xl mx-auto">
+        <h2 class="section-title text-3xl md:text-5xl font-bold text-center mb-4 tracking-tight">Atendemos empresas em todo o Brasil</h2>
+        <p class="reveal text-slate-400 text-center mb-16 max-w-2xl mx-auto">
           Operação 100% digital, com agilidade, proximidade e acompanhamento próximo em qualquer estado.
         </p>
 
         <div class="flex flex-col lg:flex-row items-center gap-12">
-          <div class="relative lg:w-1/2 flex justify-center group">
+          <div class="reveal relative lg:w-1/2 flex justify-center group">
             <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-80 h-80 rounded-full bg-emerald-600/10 blur-[100px] pointer-events-none transition-all duration-700 group-hover:bg-emerald-500/20 group-hover:scale-110"></div>
             <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-60 h-60 rounded-full bg-blue-700/10 blur-[70px] pointer-events-none"></div>
 
@@ -282,7 +285,7 @@
           </div>
 
           <div class="lg:w-1/2 flex flex-col gap-5">
-            <p class="text-lg text-slate-300 leading-relaxed">
+            <p class="reveal text-lg text-slate-300 leading-relaxed">
               Nossa estrutura permite atender empresas nos
               <strong class="text-white">27 estados</strong>
               com uma operação remota, organizada e eficiente, mantendo proximidade no atendimento e velocidade na execução.
@@ -290,9 +293,10 @@
 
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mt-2">
               <div
-                v-for="region in regions"
+                v-for="(region, i) in regions"
                 :key="region.name"
-                class="flex items-center gap-3 px-4 py-3 rounded-xl bg-[#0C1628] border border-[#1A2A45] hover:border-cyan-800/60 hover:bg-[#0f1e3a] transition-all duration-200 cursor-default"
+                class="reveal flex items-center gap-3 px-4 py-3 rounded-xl bg-[#0C1628] border border-[#1A2A45] hover:border-cyan-800/60 hover:bg-[#0f1e3a] transition-all duration-200 cursor-default"
+                :style="{ transitionDelay: i * 80 + 'ms' }"
               >
                 <span
                   class="w-2.5 h-2.5 rounded-full shrink-0"
@@ -305,7 +309,7 @@
               </div>
             </div>
 
-            <div class="mt-4 grid grid-cols-3 items-center gap-0 p-5 rounded-2xl bg-gradient-to-r from-blue-900/30 to-cyan-900/20 border border-cyan-900/40">
+            <div class="reveal mt-4 grid grid-cols-3 items-center gap-0 p-5 rounded-2xl bg-gradient-to-r from-blue-900/30 to-cyan-900/20 border border-cyan-900/40">
               <div class="text-center">
                 <p class="text-3xl font-extrabold bg-gradient-to-r from-blue-400 via-cyan-400 to-emerald-400 bg-clip-text text-transparent">27</p>
                 <p class="text-slate-400 text-xs mt-1">estados atendidos</p>
@@ -321,7 +325,7 @@
             </div>
 
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-2">
-              <div v-for="benefit in digitalBenefits" :key="benefit.title" class="rounded-2xl bg-[#0C1628] border border-[#1A2A45] p-5">
+              <div v-for="(benefit, i) in digitalBenefits" :key="benefit.title" class="reveal rounded-2xl bg-[#0C1628] border border-[#1A2A45] p-5" :style="{ transitionDelay: i * 120 + 'ms' }">
                 <div class="flex items-center gap-3 mb-3">
                   <div class="w-9 h-9 rounded-xl flex items-center justify-center shrink-0" :class="benefit.iconBg">
                     <div class="w-5 h-5" :class="benefit.iconColor" v-html="benefit.icon"></div>
@@ -339,13 +343,13 @@
     <!-- FAQ -->
     <section class="py-24 px-6 bg-[#080E1A] border-y border-[#1A2A45]">
       <div class="max-w-3xl mx-auto">
-        <span class="block text-center text-cyan-400 text-xs font-semibold tracking-widest uppercase mb-4">
+        <span class="reveal block text-center text-cyan-400 text-xs font-semibold tracking-widest uppercase mb-4">
           Dúvidas frequentes
         </span>
-        <h2 class="text-3xl md:text-5xl font-bold text-center mb-16 tracking-tight">Perguntas frequentes</h2>
+        <h2 class="section-title text-3xl md:text-5xl font-bold text-center mb-16 tracking-tight">Perguntas frequentes</h2>
 
         <div class="divide-y divide-[#1A2A45]">
-          <div v-for="(faq, i) in faqs" :key="i" class="py-5">
+          <div v-for="(faq, i) in faqs" :key="i" class="reveal py-5" :style="{ transitionDelay: i * 80 + 'ms' }">
             <button
               class="flex w-full items-center justify-between gap-4 text-left group"
               @click="openFaq = openFaq === i ? null : i"
@@ -383,14 +387,14 @@
       <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[300px] h-[200px] rounded-full bg-emerald-600/15 blur-[80px] pointer-events-none"></div>
 
       <div class="relative z-10 max-w-2xl mx-auto">
-        <h2 class="text-3xl md:text-5xl font-bold mb-6 tracking-tight">
+        <h2 class="section-title text-3xl md:text-5xl font-bold mb-6 tracking-tight">
           Pronto para estruturar<br />
           <span class="bg-gradient-to-r from-blue-400 via-cyan-400 to-emerald-400 bg-clip-text text-transparent">
             seu crescimento?
           </span>
         </h2>
 
-        <p class="text-slate-400 mb-10 text-lg">
+        <p class="reveal text-slate-400 mb-10 text-lg">
           Receba um diagnóstico gratuito e veja o que faz sentido implementar no seu negócio, sem compromisso.
         </p>
 
@@ -406,7 +410,7 @@
           Solicitar diagnóstico gratuito
         </a>
 
-        <p class="mt-6 text-sm text-slate-500 flex flex-wrap justify-center gap-x-6 gap-y-1">
+        <p class="reveal mt-6 text-sm text-slate-500 flex flex-wrap justify-center gap-x-6 gap-y-1">
           <span>✓ Diagnóstico gratuito</span>
           <span>✓ Sem compromisso</span>
           <span>✓ Resposta em minutos</span>
@@ -449,7 +453,7 @@
 </template>
 
 <script setup lang="ts">
-import { ref } from 'vue'
+import { ref, onMounted } from 'vue'
 
 const clockSvg = `<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" /></svg>`
 const checkSvg = `<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75 11.25 15 15 9.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" /></svg>`
@@ -619,4 +623,54 @@ const faqs = [
     a: 'Sim. Nossa operação é 100% digital, então conseguimos atender empresas em qualquer estado do Brasil com proximidade e agilidade.',
   },
 ]
+
+onMounted(() => {
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in-view')
+          observer.unobserve(entry.target)
+        }
+      })
+    },
+    { threshold: 0.2 }
+  )
+  document.querySelectorAll('.section-title, .reveal').forEach((el) => observer.observe(el))
+})
 </script>
+
+<style scoped>
+.section-title {
+  opacity: 0;
+  transform: translateY(28px);
+  transition:
+    opacity 0.65s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.section-title.in-view {
+  opacity: 1;
+  transform: translateY(0);
+  animation: titleGlow 1.5s ease 0.35s forwards;
+}
+
+@keyframes titleGlow {
+  0%   { filter: brightness(1) drop-shadow(0 0 0px transparent); }
+  40%  { filter: brightness(1.18) drop-shadow(0 0 22px rgba(103, 232, 249, 0.5)) drop-shadow(0 0 8px rgba(52, 211, 153, 0.35)); }
+  100% { filter: brightness(1) drop-shadow(0 0 0px transparent); }
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition:
+    opacity 0.6s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal.in-view {
+  opacity: 1;
+  transform: translateY(0);
+}
+</style>
