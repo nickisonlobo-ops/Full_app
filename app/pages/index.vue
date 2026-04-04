@@ -5,7 +5,7 @@
       <div class="max-w-6xl mx-auto px-6 flex items-center justify-between h-16">
         <img src="/logo.png" alt="Expand" class="h-5 w-auto object-contain" draggable="false" />
         <a
-          href="https://wa.me/5511940527609"
+          href="https://wa.me/5511940527609?text=Ol%C3%A1%2C%20vi%20no%20site%20sobre%20o%20diagn%C3%B3stico%20gratuito.%0A%0AQuero%20entender%20como%20melhorar%20meu%20neg%C3%B3cio."
           target="_blank"
           rel="noopener noreferrer"
           class="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-gradient-to-r from-blue-600 to-emerald-500 font-semibold text-sm hover:opacity-90 transition-opacity"
@@ -17,14 +17,16 @@
 
     <!-- Hero -->
     <header class="relative flex flex-col items-center justify-center min-h-screen px-6 pb-20 text-center overflow-hidden pt-32">
-      <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[700px] rounded-full bg-blue-700/20 blur-[130px] pointer-events-none"></div>
-      <div class="absolute bottom-1/4 right-1/4 w-[350px] h-[350px] rounded-full bg-emerald-600/15 blur-[100px] pointer-events-none"></div>
-      <div class="absolute inset-0 bg-[linear-gradient(rgba(255,255,255,0.025)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.025)_1px,transparent_1px)] bg-[size:60px_60px] pointer-events-none"></div>
+      <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] rounded-full bg-blue-600/15 blur-[150px] pointer-events-none"></div>
+      <div class="absolute top-1/3 left-1/4 w-[400px] h-[400px] rounded-full bg-cyan-500/[0.07] blur-[120px] pointer-events-none"></div>
+      <div class="absolute bottom-1/4 right-1/4 w-[350px] h-[350px] rounded-full bg-violet-700/10 blur-[100px] pointer-events-none"></div>
+      <div class="absolute inset-0 bg-[linear-gradient(rgba(6,182,212,0.04)_1px,transparent_1px),linear-gradient(90deg,rgba(6,182,212,0.04)_1px,transparent_1px)] bg-[size:50px_50px] pointer-events-none"></div>
+      <div class="scan-beam pointer-events-none"></div>
 
       <div class="relative z-10 max-w-4xl mx-auto">
-        <span class="inline-flex items-center gap-2 px-4 py-1.5 mb-6 text-xs font-semibold tracking-widest uppercase rounded-full border border-[#1A2A45] bg-[#0C1628] text-cyan-400">
-          <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
-          Expansão de Negócios
+        <span class="inline-flex items-center gap-2 px-4 py-1.5 mb-6 text-xs font-mono font-semibold tracking-widest uppercase rounded-lg border border-cyan-500/30 bg-cyan-950/50 text-cyan-400 shadow-[0_0_24px_rgba(6,182,212,0.12)]">
+          <span class="w-1.5 h-1.5 rounded-full bg-cyan-400 animate-pulse shadow-[0_0_8px_rgba(34,211,238,0.9)]"></span>
+          <span class="text-cyan-700">IA //</span>&nbsp;Expansão de Negócios
         </span>
 
         <div class="flex items-center justify-center gap-3 mb-7">
@@ -52,7 +54,7 @@
 
         <div class="flex flex-col sm:flex-row gap-4 justify-center">
           <a
-            href="https://wa.me/5511940527609"
+            href="https://wa.me/5511940527609?text=Ol%C3%A1%2C%20vi%20no%20site%20sobre%20o%20diagn%C3%B3stico%20gratuito.%0A%0AQuero%20entender%20como%20melhorar%20meu%20neg%C3%B3cio."
             target="_blank"
             rel="noopener noreferrer"
             class="inline-flex items-center justify-center gap-2.5 px-8 py-4 bg-gradient-to-r from-blue-600 to-emerald-500 hover:opacity-90 rounded-xl font-semibold text-lg transition-opacity shadow-lg shadow-blue-900/30"
@@ -87,14 +89,60 @@
         </p>
       </div>
 
+      <!-- AI Terminal decoration -->
+      <div class="absolute top-[28%] right-8 xl:right-20 hidden lg:block pointer-events-none z-0">
+        <div class="font-mono text-[11px] leading-relaxed border border-cyan-900/40 rounded-xl px-4 py-3 bg-[#020810]/80 backdrop-blur-sm shadow-[0_0_40px_rgba(6,182,212,0.07),inset_0_1px_0_rgba(6,182,212,0.06)]">
+          <div class="flex items-center gap-1.5 mb-2.5 pb-2 border-b border-cyan-900/30">
+            <span class="w-2 h-2 rounded-full bg-red-500/50"></span>
+            <span class="w-2 h-2 rounded-full bg-yellow-500/50"></span>
+            <span class="w-2 h-2 rounded-full bg-emerald-500/50"></span>
+            <span class="ml-2 text-[10px] text-cyan-900">expand.ai ~ session</span>
+          </div>
+          <p class="text-cyan-500/70">$ init --mode=growth</p>
+          <p class="text-slate-700 text-[10px]">→ scanning business data...</p>
+          <p class="text-emerald-400/60">✓ AI pipeline activated</p>
+          <p class="text-slate-700 text-[10px]">→ optimizing lead flow...</p>
+          <p class="text-cyan-400/70">✓ 3x more qualified leads</p>
+          <p class="text-slate-700 text-[10px]">→ automating ops...</p>
+          <p class="text-cyan-500/70 flex items-center gap-1">$ scale --auto<span class="terminal-cursor ml-0.5">▋</span></p>
+        </div>
+      </div>
+
+      <!-- Neural network decoration -->
+      <div class="absolute left-4 xl:left-14 top-1/2 -translate-y-1/2 hidden xl:block pointer-events-none z-0">
+        <svg width="180" height="200" viewBox="0 0 180 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="90" cy="100" r="6" fill="#06b6d4" opacity="0.7"/>
+          <circle cx="30" cy="50" r="4" fill="#3b82f6" opacity="0.6"/>
+          <circle cx="150" cy="50" r="4" fill="#3b82f6" opacity="0.6"/>
+          <circle cx="15" cy="120" r="4" fill="#6366f1" opacity="0.5"/>
+          <circle cx="165" cy="120" r="4" fill="#6366f1" opacity="0.5"/>
+          <circle cx="50" cy="170" r="4" fill="#10b981" opacity="0.6"/>
+          <circle cx="130" cy="170" r="4" fill="#10b981" opacity="0.6"/>
+          <circle cx="60" cy="20" r="3" fill="#06b6d4" opacity="0.4"/>
+          <circle cx="120" cy="20" r="3" fill="#06b6d4" opacity="0.4"/>
+          <line x1="90" y1="100" x2="30" y2="50" stroke="#06b6d4" stroke-width="0.8" opacity="0.4"/>
+          <line x1="90" y1="100" x2="150" y2="50" stroke="#06b6d4" stroke-width="0.8" opacity="0.4"/>
+          <line x1="90" y1="100" x2="15" y2="120" stroke="#6366f1" stroke-width="0.8" opacity="0.35"/>
+          <line x1="90" y1="100" x2="165" y2="120" stroke="#6366f1" stroke-width="0.8" opacity="0.35"/>
+          <line x1="90" y1="100" x2="50" y2="170" stroke="#10b981" stroke-width="0.8" opacity="0.35"/>
+          <line x1="90" y1="100" x2="130" y2="170" stroke="#10b981" stroke-width="0.8" opacity="0.35"/>
+          <line x1="30" y1="50" x2="60" y2="20" stroke="#3b82f6" stroke-width="0.5" opacity="0.25"/>
+          <line x1="150" y1="50" x2="120" y2="20" stroke="#3b82f6" stroke-width="0.5" opacity="0.25"/>
+          <line x1="30" y1="50" x2="15" y2="120" stroke="#3b82f6" stroke-width="0.5" opacity="0.25"/>
+          <line x1="150" y1="50" x2="165" y2="120" stroke="#3b82f6" stroke-width="0.5" opacity="0.25"/>
+          <circle cx="90" cy="100" r="22" stroke="#06b6d4" stroke-width="0.5" opacity="0.2" stroke-dasharray="3 6"/>
+          <circle cx="90" cy="100" r="50" stroke="#3b82f6" stroke-width="0.3" opacity="0.1" stroke-dasharray="2 8"/>
+        </svg>
+      </div>
+
       <div class="absolute bottom-0 inset-x-0 h-32 bg-gradient-to-t from-[#05080F] to-transparent pointer-events-none"></div>
     </header>
 
     <!-- Stats -->
     <section class="py-20 px-6 bg-[#080E1A] border-y border-[#1A2A45]">
       <div class="max-w-5xl mx-auto">
-        <span class="reveal block text-center text-cyan-400 text-xs font-semibold tracking-widest uppercase mb-4">
-          Resultados
+        <span class="reveal block text-center font-mono text-cyan-400 text-xs tracking-widest uppercase mb-4">
+          <span class="opacity-30">[</span> Resultados <span class="opacity-30">]</span>
         </span>
         <h2 class="section-title text-3xl md:text-5xl font-bold text-center mb-16 tracking-tight">
           Resultados que a estrutura certa pode gerar
@@ -102,7 +150,7 @@
         <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
           <div v-for="(stat, i) in stats" :key="stat.label" class="reveal flex flex-col items-center gap-3 text-center" :style="{ transitionDelay: i * 120 + 'ms' }">
             <div class="w-10 h-10 text-cyan-400 mx-auto" v-html="stat.icon"></div>
-            <p class="text-4xl font-extrabold text-white">{{ stat.value }}</p>
+            <p class="text-4xl font-extrabold font-mono tabular-nums text-white">{{ stat.value }}</p>
             <p class="text-slate-400 text-sm">{{ stat.label }}</p>
           </div>
         </div>
@@ -112,8 +160,8 @@
     <!-- Services -->
     <section id="servicos" class="scroll-mt-24 py-24 px-6 bg-[#05080F]">
       <div class="max-w-5xl mx-auto">
-        <span class="reveal block text-center text-cyan-400 text-xs font-semibold tracking-widest uppercase mb-4">
-          O que fazemos
+        <span class="reveal block text-center font-mono text-cyan-400 text-xs tracking-widest uppercase mb-4">
+          <span class="opacity-30">[</span> O que fazemos <span class="opacity-30">]</span>
         </span>
         <h2 class="section-title text-3xl md:text-5xl font-bold text-center mb-4 tracking-tight">Soluções para destravar seu crescimento</h2>
         <p class="reveal text-slate-400 text-center mb-16 max-w-2xl mx-auto">
@@ -124,7 +172,7 @@
           <div
             v-for="(service, i) in services"
             :key="service.title"
-            class="reveal group relative bg-[#0C1628] rounded-2xl p-7 border border-[#1A2A45] hover:border-cyan-800 transition-all duration-300 overflow-hidden"
+            class="tech-card reveal group relative bg-[#0C1628] rounded-2xl p-7 border border-[#1A2A45] hover:border-cyan-800 transition-all duration-300 overflow-hidden"
             :style="{ transitionDelay: i * 120 + 'ms' }"
           >
             <div class="absolute top-0 inset-x-0 h-px bg-gradient-to-r from-blue-600 via-cyan-500 to-emerald-500 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
@@ -138,7 +186,7 @@
 
         <div class="reveal mt-12 text-center">
           <a
-            href="https://wa.me/5511940527609"
+            href="https://wa.me/5511940527609?text=Ol%C3%A1%2C%20vi%20no%20site%20sobre%20o%20diagn%C3%B3stico%20gratuito.%0A%0AQuero%20entender%20como%20melhorar%20meu%20neg%C3%B3cio."
             target="_blank"
             rel="noopener noreferrer"
             class="inline-flex items-center gap-2.5 px-8 py-4 bg-gradient-to-r from-blue-600 to-emerald-500 hover:opacity-90 rounded-xl font-semibold text-lg transition-opacity shadow-lg shadow-blue-900/30"
@@ -155,8 +203,8 @@
     <!-- How it works -->
     <section id="como-funciona" class="scroll-mt-24 py-24 px-6 bg-[#080E1A] border-y border-[#1A2A45]">
       <div class="max-w-5xl mx-auto">
-        <span class="reveal block text-center text-cyan-400 text-xs font-semibold tracking-widest uppercase mb-4">
-          Metodologia
+        <span class="reveal block text-center font-mono text-cyan-400 text-xs tracking-widest uppercase mb-4">
+          <span class="opacity-30">[</span> Metodologia <span class="opacity-30">]</span>
         </span>
         <h2 class="section-title text-3xl md:text-5xl font-bold text-center mb-4 tracking-tight">Como funciona</h2>
         <p class="reveal text-slate-400 text-center mb-16 max-w-xl mx-auto">
@@ -168,7 +216,7 @@
 
           <div class="grid md:grid-cols-4 gap-10">
             <div v-for="(step, i) in steps" :key="step.number" class="reveal flex flex-col items-center text-center" :style="{ transitionDelay: i * 120 + 'ms' }">
-              <div class="relative z-10 w-16 h-16 rounded-full flex items-center justify-center mb-6 bg-gradient-to-br from-blue-600 to-emerald-500 ring-4 ring-[#080E1A] shadow-lg shadow-blue-900/40">
+              <div class="relative z-10 w-16 h-16 rounded-full flex items-center justify-center mb-6 bg-gradient-to-br from-blue-600 to-emerald-500 ring-4 ring-[#080E1A] shadow-[0_0_28px_rgba(59,130,246,0.5),0_0_60px_rgba(59,130,246,0.15)]">
                 <span class="text-white font-extrabold text-lg">{{ step.number }}</span>
               </div>
               <h3 class="text-base font-bold mb-2">{{ step.title }}</h3>
@@ -182,8 +230,8 @@
     <!-- Testimonials -->
     <section class="py-24 px-6 bg-[#05080F]">
       <div class="max-w-5xl mx-auto">
-        <span class="reveal block text-center text-cyan-400 text-xs font-semibold tracking-widest uppercase mb-4">
-          Depoimentos
+        <span class="reveal block text-center font-mono text-cyan-400 text-xs tracking-widest uppercase mb-4">
+          <span class="opacity-30">[</span> Depoimentos <span class="opacity-30">]</span>
         </span>
         <h2 class="section-title text-3xl md:text-5xl font-bold text-center mb-4 tracking-tight">O que dizem nossos clientes</h2>
 
@@ -238,8 +286,8 @@
     <!-- Trust -->
     <section class="py-24 px-6 bg-[#080E1A] border-y border-[#1A2A45]">
       <div class="max-w-5xl mx-auto">
-        <span class="reveal block text-center text-cyan-400 text-xs font-semibold tracking-widest uppercase mb-4">
-          Por que nós
+        <span class="reveal block text-center font-mono text-cyan-400 text-xs tracking-widest uppercase mb-4">
+          <span class="opacity-30">[</span> Por que nós <span class="opacity-30">]</span>
         </span>
         <h2 class="section-title text-3xl md:text-5xl font-bold text-center mb-16 tracking-tight">O que nos diferencia</h2>
 
@@ -247,7 +295,7 @@
           <div
             v-for="(trust, i) in trusts"
             :key="trust.title"
-            class="reveal p-6 rounded-2xl bg-[#0C1628] border border-[#1A2A45] hover:border-cyan-800 transition-colors"
+            class="tech-card reveal p-6 rounded-2xl bg-[#0C1628] border border-[#1A2A45] hover:border-cyan-800 transition-colors"
             :style="{ transitionDelay: i * 120 + 'ms' }"
           >
             <div class="flex items-center gap-3 mb-3">
@@ -263,8 +311,8 @@
     <!-- Coverage + Digital -->
     <section class="py-24 px-6 bg-[#05080F] border-y border-[#1A2A45]">
       <div class="max-w-5xl mx-auto">
-        <span class="reveal block text-center text-cyan-400 text-xs font-semibold tracking-widest uppercase mb-4">
-          Cobertura Nacional
+        <span class="reveal block text-center font-mono text-cyan-400 text-xs tracking-widest uppercase mb-4">
+          <span class="opacity-30">[</span> Cobertura Nacional <span class="opacity-30">]</span>
         </span>
         <h2 class="section-title text-3xl md:text-5xl font-bold text-center mb-4 tracking-tight">Atendemos empresas em todo o Brasil</h2>
         <p class="reveal text-slate-400 text-center mb-16 max-w-2xl mx-auto">
@@ -343,8 +391,8 @@
     <!-- FAQ -->
     <section class="py-24 px-6 bg-[#080E1A] border-y border-[#1A2A45]">
       <div class="max-w-3xl mx-auto">
-        <span class="reveal block text-center text-cyan-400 text-xs font-semibold tracking-widest uppercase mb-4">
-          Dúvidas frequentes
+        <span class="reveal block text-center font-mono text-cyan-400 text-xs tracking-widest uppercase mb-4">
+          <span class="opacity-30">[</span> Dúvidas frequentes <span class="opacity-30">]</span>
         </span>
         <h2 class="section-title text-3xl md:text-5xl font-bold text-center mb-16 tracking-tight">Perguntas frequentes</h2>
 
@@ -399,7 +447,7 @@
         </p>
 
         <a
-          href="https://wa.me/5511940527609"
+          href="https://wa.me/5511940527609?text=Ol%C3%A1%2C%20vi%20no%20site%20sobre%20o%20diagn%C3%B3stico%20gratuito.%0A%0AQuero%20entender%20como%20melhorar%20meu%20neg%C3%B3cio."
           target="_blank"
           rel="noopener noreferrer"
           class="inline-flex items-center gap-3 px-10 py-4 bg-gradient-to-r from-blue-600 to-emerald-500 font-bold text-lg rounded-xl hover:opacity-90 transition-opacity shadow-xl shadow-blue-900/30"
@@ -426,7 +474,7 @@
           © 2026 Expand Expansão de Negócios. Todos os direitos reservados.
         </p>
         <a
-          href="https://wa.me/5511940527609"
+          href="https://wa.me/5511940527609?text=Ol%C3%A1%2C%20vi%20no%20site%20sobre%20o%20diagn%C3%B3stico%20gratuito.%0A%0AQuero%20entender%20como%20melhorar%20meu%20neg%C3%B3cio."
           target="_blank"
           rel="noopener noreferrer"
           class="text-sm text-cyan-400 hover:text-cyan-300 transition-colors"
@@ -438,7 +486,7 @@
 
     <!-- Floating WhatsApp -->
     <a
-      href="https://wa.me/5511940527609"
+      href="https://wa.me/5511940527609?text=Ol%C3%A1%2C%20vi%20no%20site%20sobre%20o%20diagn%C3%B3stico%20gratuito.%0A%0AQuero%20entender%20como%20melhorar%20meu%20neg%C3%B3cio."
       target="_blank"
       rel="noopener noreferrer"
       class="fixed bottom-6 right-6 z-50 flex items-center gap-2.5 px-5 py-3.5 bg-[#25D366] hover:bg-[#20bf5c] text-white font-semibold rounded-full shadow-2xl shadow-black/40 transition-all duration-300 hover:scale-105"
@@ -641,6 +689,7 @@ onMounted(() => {
 </script>
 
 <style scoped>
+/* ── Reveal animations ─────────────────── */
 .section-title {
   opacity: 0;
   transform: translateY(28px);
@@ -652,12 +701,12 @@ onMounted(() => {
 .section-title.in-view {
   opacity: 1;
   transform: translateY(0);
-  animation: titleGlow 1.5s ease 0.35s forwards;
+  animation: titleGlow 1.8s ease 0.35s forwards;
 }
 
 @keyframes titleGlow {
   0%   { filter: brightness(1) drop-shadow(0 0 0px transparent); }
-  40%  { filter: brightness(1.18) drop-shadow(0 0 22px rgba(103, 232, 249, 0.5)) drop-shadow(0 0 8px rgba(52, 211, 153, 0.35)); }
+  35%  { filter: brightness(1.2) drop-shadow(0 0 30px rgba(6,182,212,0.65)) drop-shadow(0 0 12px rgba(139,92,246,0.35)); }
   100% { filter: brightness(1) drop-shadow(0 0 0px transparent); }
 }
 
@@ -672,5 +721,78 @@ onMounted(() => {
 .reveal.in-view {
   opacity: 1;
   transform: translateY(0);
+}
+
+/* ── Scan beam ─────────────────────────── */
+@keyframes scanDown {
+  0%   { top: -2px; opacity: 0; }
+  3%   { opacity: 1; }
+  97%  { opacity: 1; }
+  100% { top: 100%; opacity: 0; }
+}
+
+.scan-beam {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(6, 182, 212, 0.55) 30%,
+    rgba(139, 92, 246, 0.4) 65%,
+    transparent 100%
+  );
+  animation: scanDown 10s linear infinite;
+  z-index: 1;
+}
+
+/* ── Tech card corner brackets ─────────── */
+.tech-card {
+  position: relative;
+}
+
+.tech-card::before,
+.tech-card::after {
+  content: '';
+  position: absolute;
+  width: 13px;
+  height: 13px;
+  border-color: rgba(6, 182, 212, 0.3);
+  border-style: solid;
+  transition: border-color 0.3s ease, width 0.3s ease, height 0.3s ease;
+  pointer-events: none;
+  z-index: 10;
+}
+
+.tech-card:hover::before,
+.tech-card:hover::after {
+  border-color: rgba(6, 182, 212, 0.75);
+  width: 17px;
+  height: 17px;
+}
+
+.tech-card::before {
+  top: 7px;
+  left: 7px;
+  border-width: 1px 0 0 1px;
+}
+
+.tech-card::after {
+  bottom: 7px;
+  right: 7px;
+  border-width: 0 1px 1px 0;
+}
+
+/* ── Terminal cursor blink ─────────────── */
+.terminal-cursor {
+  display: inline-block;
+  color: rgba(6, 182, 212, 0.85);
+  animation: blink 1.1s step-end infinite;
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0; }
 }
 </style>
